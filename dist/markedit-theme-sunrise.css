@@ -1,0 +1,183 @@
+/*
+ * Sunrise for MarkEdit - Light / Dark
+ * Requires MarkEdit v1.38.0+.
+ *
+ * Palette observed in Xcode 27.2 (27B52), Appearance > Sunrise.
+ * Unofficial adaptation, not affiliated with Apple.
+ * Uses solid backgrounds instead of Xcode's gradients.
+ * Markdown and popup/search styling are MarkEdit-specific adaptations.
+ * General symbols use project colors; standard/constant names use other-member colors.
+ * Preserves MarkEdit's font family, size, spacing and Markdown formatting.
+ */
+
+@media (prefers-color-scheme: light) {
+  .cm-editor {
+    --sunrise-background: #fff1e7;
+    --sunrise-text: #292923;
+    --sunrise-comment: #746d64;
+    --sunrise-keyword: #747216;
+    --sunrise-string: #c02367;
+    --sunrise-number: #008818;
+    --sunrise-link: #0047bc;
+    --sunrise-preprocessor: #936218;
+    --sunrise-type-definition: #a95219;
+    --sunrise-member-definition: #8d2f00;
+    --sunrise-type: #c62432;
+    --sunrise-member: #a50000;
+    --sunrise-other-member: #675100;
+    --sunrise-selection: #b3d7ff;
+    --sunrise-caret: #007aff;
+    --sunrise-active-line: #f4e9df;
+    --sunrise-inline-code-background: rgba(182, 188, 178, 0.2);
+    --sunrise-invisibles: #b1a89e;
+    --sunrise-inserted: #008548;
+    --sunrise-deleted: #c72422;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .cm-editor {
+    --sunrise-background: #3a1d00;
+    --sunrise-text: #ebf9e1;
+    --sunrise-comment: #bfb48d;
+    --sunrise-keyword: #eba800;
+    --sunrise-string: #00dc92;
+    --sunrise-number: #00d2e1;
+    --sunrise-link: #5b97e6;
+    --sunrise-preprocessor: #ff8d7a;
+    --sunrise-type-definition: #fb9e00;
+    --sunrise-member-definition: #c8853c;
+    --sunrise-type: #ff905f;
+    --sunrise-member: #de743d;
+    --sunrise-other-member: #f54c93;
+    --sunrise-selection: #3f638b;
+    --sunrise-caret: #007aff;
+    --sunrise-active-line: #3f3012;
+    --sunrise-inline-code-background: rgba(91, 156, 120, 0.2);
+    --sunrise-invisibles: #898370;
+    --sunrise-inserted: #00de75;
+    --sunrise-deleted: #ff8c7f;
+  }
+}
+
+.cm-editor {
+  --markedit-editor-color: var(--sunrise-text);
+  --markedit-editor-background-color: var(--sunrise-background);
+  --markedit-caret-color: var(--sunrise-caret);
+  --markedit-selection-background-color: var(--sunrise-selection);
+  --markedit-selection-match-color: var(--sunrise-text);
+  --markedit-selection-match-background-color: var(--sunrise-selection);
+  --markedit-search-match-color: var(--sunrise-text);
+  --markedit-search-match-background-color: var(--sunrise-active-line);
+  --markedit-search-match-outline: 1px solid var(--sunrise-keyword);
+  --markedit-search-match-selected-color: var(--sunrise-text);
+  --markedit-search-match-selected-background-color: var(--sunrise-selection);
+  --markedit-search-match-selected-box-shadow: none;
+  --markedit-bracket-match-color: var(--sunrise-text);
+  --markedit-bracket-match-background-color: var(--sunrise-active-line);
+  --markedit-bracket-match-outline: 1px solid var(--sunrise-keyword);
+  --markedit-bracket-match-box-shadow: none;
+  --markedit-gutter-color: var(--sunrise-comment);
+  --markedit-gutter-background-color: var(--sunrise-background);
+  --markedit-gutter-active-color: var(--sunrise-text);
+  --markedit-gutter-active-background-color: var(--sunrise-active-line);
+  --markedit-fold-color: var(--sunrise-comment);
+  --markedit-fold-placeholder-background-color: transparent;
+  --markedit-invisibles-color: var(--sunrise-invisibles);
+  --markedit-invisibles-selected-color: var(--sunrise-text);
+  --markedit-line-active-background-color: var(--sunrise-active-line);
+  --markedit-line-active-box-shadow: none;
+  --markedit-completion-background: var(--sunrise-background);
+  --markedit-completion-border-color: var(--sunrise-invisibles);
+  --markedit-completion-selected-color: var(--sunrise-text);
+  --markedit-completion-selected-background: var(--sunrise-active-line);
+  --markedit-completion-match-color: var(--sunrise-keyword);
+  --markedit-completion-match-text-shadow: none;
+  --markedit-preview-button-color: var(--sunrise-comment);
+  --markedit-preview-button-hover-background-color: var(--sunrise-active-line);
+
+  --markedit-markdown-heading-color: var(--sunrise-keyword);
+  --markedit-markdown-heading-text-shadow: none;
+  --markedit-markdown-quote-color: var(--sunrise-comment);
+  --markedit-markdown-quote-text-shadow: none;
+  --markedit-markdown-bold-color: var(--sunrise-text);
+  --markedit-markdown-bold-text-shadow: none;
+  --markedit-markdown-italic-color: var(--sunrise-text);
+  --markedit-markdown-italic-text-shadow: none;
+  --markedit-markdown-link-color: var(--sunrise-link);
+  --markedit-markdown-link-text-shadow: none;
+  --markedit-markdown-link-destination-color: var(--sunrise-link);
+  --markedit-markdown-inline-code-color: var(--sunrise-string);
+  --markedit-markdown-inline-code-text-shadow: none;
+  --markedit-markdown-inline-code-background-color: var(--sunrise-inline-code-background);
+  --markedit-markdown-divider-color: var(--sunrise-invisibles);
+  --markedit-markdown-divider-text-shadow: none;
+  --markedit-markdown-code-info-color: var(--sunrise-comment);
+  --markedit-markdown-code-info-text-shadow: none;
+  --markedit-markdown-marker-color: var(--sunrise-comment);
+  --markedit-markdown-marker-text-shadow: none;
+  --markedit-markdown-task-marker-color: var(--sunrise-keyword);
+  --markedit-markdown-code-block-background-color: transparent;
+  --markedit-markdown-frontmatter-background-color: transparent;
+  --markedit-markdown-table-background-color: transparent;
+
+  --markedit-syntax-name-color: var(--sunrise-member);
+  --markedit-syntax-name-text-shadow: none;
+  --markedit-syntax-name-definition-color: var(--sunrise-member-definition);
+  --markedit-syntax-literal-color: var(--sunrise-number);
+  --markedit-syntax-literal-text-shadow: none;
+  --markedit-syntax-meta-color: var(--sunrise-preprocessor);
+  --markedit-syntax-meta-text-shadow: none;
+  --markedit-syntax-meta-font-style: normal;
+  --markedit-syntax-processing-instruction-color: var(--sunrise-preprocessor);
+  --markedit-syntax-comment-color: var(--sunrise-comment);
+  --markedit-syntax-comment-text-shadow: none;
+  --markedit-syntax-keyword-color: var(--sunrise-keyword);
+  --markedit-syntax-keyword-text-shadow: none;
+  --markedit-syntax-self-color: var(--sunrise-keyword);
+  --markedit-syntax-null-color: var(--sunrise-keyword);
+  --markedit-syntax-unit-color: var(--sunrise-number);
+  --markedit-syntax-operator-color: var(--sunrise-text);
+  --markedit-syntax-operator-text-shadow: none;
+  --markedit-syntax-keyword-operator-color: var(--sunrise-keyword);
+  --markedit-syntax-punctuation-color: var(--sunrise-text);
+  --markedit-syntax-punctuation-text-shadow: none;
+  --markedit-syntax-string-color: var(--sunrise-string);
+  --markedit-syntax-string-text-shadow: none;
+  --markedit-syntax-string-special-color: var(--sunrise-string);
+  --markedit-syntax-character-color: var(--sunrise-number);
+  --markedit-syntax-regular-expression-color: var(--sunrise-string);
+  --markedit-syntax-escape-color: var(--sunrise-string);
+  --markedit-syntax-url-color: var(--sunrise-link);
+  --markedit-syntax-atom-color: var(--sunrise-keyword);
+  --markedit-syntax-boolean-color: var(--sunrise-keyword);
+  --markedit-syntax-number-color: var(--sunrise-number);
+  --markedit-syntax-variable-color: var(--sunrise-member);
+  --markedit-syntax-variable-definition-color: var(--sunrise-member-definition);
+  --markedit-syntax-property-color: var(--sunrise-member);
+  --markedit-syntax-property-definition-color: var(--sunrise-member-definition);
+  --markedit-syntax-type-color: var(--sunrise-type);
+  --markedit-syntax-type-definition-color: var(--sunrise-type-definition);
+  --markedit-syntax-class-color: var(--sunrise-type);
+  --markedit-syntax-namespace-color: var(--sunrise-type);
+  --markedit-syntax-attribute-color: var(--sunrise-keyword);
+  --markedit-syntax-annotation-color: var(--sunrise-keyword);
+  --markedit-syntax-tag-color: var(--sunrise-type);
+  --markedit-syntax-label-color: var(--sunrise-member);
+  --markedit-syntax-constant-color: var(--sunrise-other-member);
+  --markedit-syntax-function-color: var(--sunrise-member);
+  --markedit-syntax-function-property-color: var(--sunrise-member);
+  --markedit-syntax-macro-color: var(--sunrise-preprocessor);
+  --markedit-syntax-variable-special-color: var(--sunrise-member);
+  --markedit-syntax-inserted-color: var(--sunrise-inserted);
+  --markedit-syntax-inserted-background-color: transparent;
+  --markedit-syntax-inserted-text-shadow: none;
+  --markedit-syntax-deleted-color: var(--sunrise-deleted);
+  --markedit-syntax-deleted-background-color: transparent;
+  --markedit-syntax-deleted-text-shadow: none;
+  --markedit-syntax-changed-color: var(--sunrise-preprocessor);
+  --markedit-syntax-changed-text-shadow: none;
+  --markedit-syntax-invalid-color: var(--sunrise-deleted);
+  --markedit-syntax-invalid-border-bottom: 1px dotted var(--sunrise-deleted);
+  --markedit-syntax-invalid-text-shadow: none;
+}
