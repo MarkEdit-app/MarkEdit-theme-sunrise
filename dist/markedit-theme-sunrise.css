@@ -80,7 +80,6 @@
   --markedit-gutter-color: var(--sunrise-comment);
   --markedit-gutter-background-color: var(--sunrise-background);
   --markedit-gutter-active-color: var(--sunrise-text);
-  --markedit-gutter-active-background-color: var(--sunrise-active-line);
   --markedit-fold-color: var(--sunrise-comment);
   --markedit-fold-placeholder-background-color: transparent;
   --markedit-invisibles-color: var(--sunrise-invisibles);
