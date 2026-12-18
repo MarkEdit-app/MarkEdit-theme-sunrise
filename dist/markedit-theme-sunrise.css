@@ -26,6 +26,7 @@
     --sunrise-member: #a50000;
     --sunrise-other-member: #675100;
     --sunrise-selection: #b3d7ff;
+    --sunrise-selection-match: rgba(255, 176, 0, 0.3);
     --sunrise-caret: #007aff;
     --sunrise-active-line: #f4e9df;
     --sunrise-inline-code-background: rgba(182, 188, 178, 0.2);
@@ -51,6 +52,7 @@
     --sunrise-member: #de743d;
     --sunrise-other-member: #f54c93;
     --sunrise-selection: #3f638b;
+    --sunrise-selection-match: rgba(255, 191, 71, 0.3);
     --sunrise-caret: #007aff;
     --sunrise-active-line: #3f3012;
     --sunrise-inline-code-background: rgba(91, 156, 120, 0.2);
@@ -66,7 +68,7 @@
   --markedit-caret-color: var(--sunrise-caret);
   --markedit-selection-background-color: var(--sunrise-selection);
   --markedit-selection-match-color: var(--sunrise-text);
-  --markedit-selection-match-background-color: var(--sunrise-selection);
+  --markedit-selection-match-background-color: var(--sunrise-selection-match);
   --markedit-search-match-color: var(--sunrise-text);
   --markedit-search-match-background-color: var(--sunrise-active-line);
   --markedit-search-match-outline: 1px solid var(--sunrise-keyword);
